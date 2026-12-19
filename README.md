@@ -87,3 +87,13 @@ A successful build and Firebase run have not been independently verified as part
 - The main activity loads students with a one-time Firestore query when the activity starts and after a successful save; it does not use a real-time snapshot listener.
 - The separate `StudentFormActivity` duplicates save logic but is not currently linked from the main screen.
 - Configure Firestore Security Rules before deployment. Client-side validation is not a substitute for server-side security rules.
+
+
+## Student submission details
+
+| Field | Value |
+|---|---|
+| Name | Abdullah Khan Chouhan |
+| SAP ID | 70147347 |
+| Section | 7W |
+
