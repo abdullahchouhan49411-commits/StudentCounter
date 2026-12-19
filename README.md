@@ -37,14 +37,14 @@ Photos of the phone screen were enhanced for readability (contrast and brightnes
 
 | Validation (empty fields) | Student list after reopening the app |
 |---|---|
-| ![Validation](screenshots/01-validation-message.jpg) | ![List](screenshots/02-student-list-after-restart.png) |
+| ![Validation](01-validation-message.jpg) | ![List](02-student-list-after-restart.png) |
 
 **Firebase Console**
 
-![Students collection](screenshots/03-firestore-students-collection.png)
-![Student-05](screenshots/04-firestore-student-05.png)
-![Counter before restart](screenshots/05-counter-nextNumber-6.png)
-![Counter after restart](screenshots/06-counter-nextNumber-7.png)
+![Students collection](03-firestore-students-collection.png)
+![Student-05](04-firestore-student-05.png)
+![Counter before restart](05-counter-nextNumber-6.png)
+![Counter after restart](06-counter-nextNumber-7.png)
 
 ## Testing Summary
 | Test | Result |
